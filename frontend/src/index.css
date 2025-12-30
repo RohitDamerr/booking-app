@@ -1,0 +1,50 @@
+/* Global responsive helpers */
+
+html {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+img,
+video,
+canvas,
+iframe {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Make generic containers behave well on small screens */
+.auto-container {
+  width: 100%;
+  margin: 0 auto;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+@media (min-width: 1200px) {
+  .auto-container {
+    max-width: 1200px;
+  }
+}
+
+/* Ensure main page wrapper never overflows horizontally */
+.page-wrapper {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+
+
